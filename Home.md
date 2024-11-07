@@ -17,6 +17,9 @@ _**iSpy**_ is a privacy-first software company dedicated to protecting individua
 
 iSpy envisions a future where personal data remains just that—personal. By developing user-friendly, high-security tools, they aim to return data ownership to the individual and create a safer digital environment where privacy is respected and data breaches are a relic of the past. iSpy is committed to transparency, ethical data use, and empowering users with the knowledge and tools they need to protect themselves in an increasingly interconnected world.
 
-Please read our license [iSpy License](https://github.com/MacCreaRay/iSpy/blob/main/LICENSE)
+Our license can be found here: [iSpy License](https://github.com/MacCreaRay/iSpy/blob/main/LICENSE)
 
+## Reasoning to use GNU General Public License (GPL v3) 
+
+* Given iSpy’s focus on privacy and security GPL v3 aligns best with our core mission, which is to maximize transparency and collaboration, ensuring that all derivative privacy tools remain open-source. We want to make the world a better place and believe this is the best way moving forward into the great yonder.
 
